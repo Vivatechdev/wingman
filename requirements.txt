@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+python-multipart
+slowapi
+pytest
+httpx
+python-dotenv
