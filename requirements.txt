@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+stripe
+sqlalchemy
+python-dotenv
+httpx
+pytest
